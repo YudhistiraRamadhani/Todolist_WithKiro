@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "judul": "Revisi desain landing page",
+    "status": "berjalan",
+    "prioritas": "tinggi"
+  },
+  {
+    "id": "2",
+    "judul": "Tulis dokumentasi API",
+    "status": "antre",
+    "prioritas": "sedang"
+  },
+  {
+    "id": "3",
+    "judul": "Perbaiki bug form login",
+    "status": "berjalan",
+    "prioritas": "tinggi"
+  },
+  {
+    "id": "4",
+    "judul": "Review pull request tim",
+    "status": "antre",
+    "prioritas": "sedang"
+  },
+  {
+    "id": "5",
+    "judul": "Setup CI/CD pipeline",
+    "status": "selesai",
+    "prioritas": "tinggi"
+  },
+  {
+    "id": "6",
+    "judul": "Optimasi query database",
+    "status": "antre",
+    "prioritas": "rendah"
+  },
+  {
+    "id": "7",
+    "judul": "Update dependensi proyek",
+    "status": "selesai",
+    "prioritas": "rendah"
+  },
+  {
+    "id": "8",
+    "judul": "Buat halaman profil pengguna",
+    "status": "antre",
+    "prioritas": "sedang"
+  }
+]

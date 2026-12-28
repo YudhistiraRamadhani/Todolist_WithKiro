@@ -1,4 +1,4 @@
-- [ ] 1. Buat tipe + fungsi baca data
+- [x] 1. Buat tipe + fungsi baca data
   - Buat lib/tugas.jsx dengan tipe Tugas
   - Fungsi bacaTugas() membaca data/tugas.json
   - Tangani berkas tidak ditemukan -> array kosong
